@@ -1,0 +1,45 @@
+{
+	"tickets":	[{
+			"Proprietario":	"riccardo",
+			"Titolo":	"Problema di connessione",
+			"Descrizione":	"Non riesco a guardare la partita!",
+			"Data creazione":	"08/08/2025",
+			"Priorità":	"Media",
+			"Stato":	"Aperto",
+			"Agente assegnato":	"luigi"
+		}, {
+			"Proprietario":	"riccardo",
+			"Titolo":	"Problemi con la scheda video",
+			"Descrizione":	"Il PC è acceso ma lo schermo è buio.",
+			"Data creazione":	"01/05/2025",
+			"Priorità":	"Bassa",
+			"Stato":	"Chiuso",
+			"Agente assegnato":	"Non assegnato"
+		}, {
+			"Proprietario":	"leonardo",
+			"Titolo":	"Problemi con la scheda audio",
+			"Descrizione":	"Non funziona l'audio",
+			"Data creazione":	"03/11/2024",
+			"Priorità":	"Bassa",
+			"Stato":	"Chiuso",
+			"Agente assegnato":	"mario"
+		}, {
+			"Proprietario":	"riccardo",
+			"Titolo":	"Porta USB rotta",
+			"Descrizione":	"Non rileva nè mouse nè cuffie",
+			"Data creazione":	"10/08/2025",
+			"Priorità":	"Bassa",
+			"Stato":	"In corso",
+			"Agente assegnato":	"luigi"
+		}, {
+			"Proprietario":	"leonardo",
+			"Titolo":	"Problemi con la ventola",
+			"Descrizione":	"Fa uno strano rumore",
+			"Data creazione":	"11/08/2025",
+			"Priorità":	"Alta",
+			"Stato":	"Aperto",
+			"Agente assegnato":	"Non assegnato"
+
+		}]
+}
+
